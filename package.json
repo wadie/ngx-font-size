@@ -1,6 +1,6 @@
 {
   "name": "ngx-font-size",
-  "version": "22.0.1",
+  "version": "22.0.2",
   "scripts": {
     "ng": "ng",
     "build": "ng build ngx-font-size",
@@ -33,12 +33,12 @@
     "tslib": "^2.3.0"
   },
   "devDependencies": {
-    "@angular/build": "^22.0.8",
-    "@angular/cli": "^22.0.1",
-    "@angular/compiler": "^22.0.1",
-    "@angular/compiler-cli": "^22.0.1",
-    "@angular/core": "^22.0.1",
-    "ng-packagr": "^22.0.0",
+    "@angular/build": "^22.3.2",
+    "@angular/cli": "^22.3.2",
+    "@angular/compiler": "^22.3.3",
+    "@angular/compiler-cli": "^22.3.3",
+    "@angular/core": "^22.3.3",
+    "ng-packagr": "^22.3.0",
     "typescript": "~6.0.3"
   }
 }
