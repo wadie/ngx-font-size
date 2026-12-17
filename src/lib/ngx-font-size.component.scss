@@ -2,7 +2,7 @@ $iconColor: var(--icon-color);
 $selectedColor: var(--selected-color);
 $font-size: var(--font-size);
 
-* {
+*:not(html) {
     font-size: $font-size;
 }
 
